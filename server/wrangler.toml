@@ -1,0 +1,14 @@
+name = "soullent-server"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+# Replace with the exact GitHub Pages origin (no trailing slash).
+ALLOWED_ORIGIN = "https://allesent.github.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "soullent-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"

@@ -1,0 +1,16 @@
+{
+  "name": "soullent-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create soullent-db",
+    "db:migrate:local": "wrangler d1 migrations apply soullent-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply soullent-db --remote"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
