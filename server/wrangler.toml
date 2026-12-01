@@ -10,5 +10,5 @@ ALLOWED_ORIGIN = "https://allesent.github.io"
 [[d1_databases]]
 binding = "DB"
 database_name = "soulent-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "36fd300d-4b19-4f29-bbc9-73d16f0a87ad"
 migrations_dir = "migrations"
