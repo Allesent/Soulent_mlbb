@@ -6,9 +6,9 @@
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "db:create": "wrangler d1 create soullent-db",
-    "db:migrate:local": "wrangler d1 migrations apply soullent-db --local",
-    "db:migrate:remote": "wrangler d1 migrations apply soullent-db --remote"
+    "db:create": "wrangler d1 create soulent-db",
+    "db:migrate:local": "wrangler d1 migrations apply soulent-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply soulent-db --remote"
   },
   "devDependencies": {
     "wrangler": "^4.0.0"
